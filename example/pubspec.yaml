@@ -14,7 +14,7 @@ dependencies:
     path: ../
   native_device_orientation: 2.1.3
   simple_3d: any
-  simple_3d_renderer: ^24.0.0
+  simple_3d_renderer: ^24.0.1
   util_simple_3d: any
 
 dev_dependencies:
